@@ -10,38 +10,41 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+1.	Open new file and then select the create sketch.
+   
+2.	Select the XY plane.
+   
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/913e03c1-b213-48f8-99e0-dc742d2d278c" />
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+<img width="336" height="430" alt="WhatsApp Image 2026-11-30 at 4 00 35 PM" src="https://github.com/user-attachments/assets/e759fd99-dcaa-477e-9a8b-a6bd512494c7" />
 
 5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+<img width="401" height="622" alt="WhatsApp Image 2026-11-30 at 3 59 55 PM" src="https://github.com/user-attachments/assets/03bae86a-b216-48e3-ad91-8fbd9fcf0344" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+6.  use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+<img width="437" height="293" alt="WhatsApp Image 2026-11-30 at 4 00 11 PM" src="https://github.com/user-attachments/assets/7dd79b51-579b-4714-b51f-bc3239ee5589" />
 
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
+7.	Extrude the sketch for given dimension.
 
 8.	After finishing the model convert to drawing sheet per  ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+<img width="322" height="430" alt="WhatsApp Image 2026-12-03 at 12 54 48 PM" src="https://github.com/user-attachments/assets/b1a57a42-6d3f-4909-a871-5bb0171add8b" />
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+<img width="893" height="485" alt="WhatsApp Image 2026-12-03 at 2 23 20 PM" src="https://github.com/user-attachments/assets/d18b008c-ca7e-4c0e-a8c2-b55a76c58034" />
+
+<img width="765" height="522" alt="WhatsApp Image 2026-12-03 at 12 55 00 PM" src="https://github.com/user-attachments/assets/88b84f6e-f61a-412f-8330-0c924d97ca6f" />
 
 ## OUTPUT:
+
+<img width="1167" height="758" alt="WhatsApp Image 2026-12-03 at 12 54 28 PM" src="https://github.com/user-attachments/assets/e85fb71c-7c39-46ef-aace-2862bb9ff390" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
